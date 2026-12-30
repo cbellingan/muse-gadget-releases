@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.6-r10/muse-gadget-waveshare_s3_216-v1.1.6-r10.bin",
+      "board_id": "waveshare_s3_216",
+      "changelog": "Fix built-in avatar leak, all-state pose rotation (speaking/listening/working), CW side bake (90/270), permanent face_bg buffer + striped 28KB upload decode & ",
+      "channel": "unstable",
+      "clean_avatar": true,
+      "device_model_id": "muse-gadget-waveshare-s3-216",
+      "key_id": "k1",
+      "min_bootloader_ver": 1,
+      "release_seq": 10,
+      "sha256": "ed87aed69bb746efb8f3ba4aaae3583c8bf8a4dcc1bd41639e1823b66f2de567",
+      "size": 2822144,
+      "target_devices": [
+        "*"
+      ],
+      "version": "1.1.6"
+    },
+    {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.5-r9/muse-gadget-waveshare_s3_216-v1.1.5-r9.bin",
       "board_id": "waveshare_s3_216",
       "changelog": "3-screen vertical swipe stack (Home/Conversation/App), isolated App canvas + persistence + call preemption, display.canvas schema/payload fix, live preview FPS",
