@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.5-r8/muse-gadget-waveshare_s3_216-v1.1.5-r8.bin",
+      "board_id": "waveshare_s3_216",
+      "changelog": "3-screen swipe stack (Home/Conversation/App), App canvas persistence & call preemption, display.canvas schema/payload fix, live preview FPS override, GIF re-up",
+      "channel": "unstable",
+      "clean_avatar": true,
+      "device_model_id": "muse-gadget-waveshare-s3-216",
+      "key_id": "k1",
+      "min_bootloader_ver": 1,
+      "release_seq": 8,
+      "sha256": "6d97cdc9d57baaf34f1e6fca544763fada3eec44c59e309a0380de8059d8caea",
+      "size": 2822144,
+      "target_devices": [
+        "*"
+      ],
+      "version": "1.1.5"
+    },
+    {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.4-r7/muse-gadget-waveshare_s3_216-v1.1.4-r7.bin",
       "board_id": "waveshare_s3_216",
       "changelog": "Issue #5 unified runtime display assets (JPEG/PNG/GIF, precedence, PSRAM cache, draw_file hold=dismiss) + fast on-device RGB565 canvas, 10-30Hz sensor bindings",
