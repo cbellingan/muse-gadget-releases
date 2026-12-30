@@ -33,40 +33,6 @@
         "*"
       ],
       "version": "1.1.2"
-    },
-    {
-      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.1-r2/muse-gadget-waveshare_s3_216-v1.1.1-r2.bin",
-      "board_id": "waveshare_s3_216",
-      "changelog": "Add Settings > About > FW build list and on-demand signed Wi-Fi OTA updates",
-      "channel": "unstable",
-      "clean_avatar": true,
-      "device_model_id": "muse-gadget-waveshare-s3-216",
-      "key_id": "k1",
-      "min_bootloader_ver": 1,
-      "release_seq": 2,
-      "sha256": "d64e784b47e038b9c5dfa66c5afe817b21fa08c37652b0aa9cdd6c677fe3f085",
-      "size": 2691072,
-      "target_devices": [
-        "*"
-      ],
-      "version": "1.1.1"
-    },
-    {
-      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.0-r1/muse-gadget-waveshare_s3_216-v1.1.0-r1.bin",
-      "board_id": "waveshare_s3_216",
-      "changelog": "Safe signed Wi-Fi OTA baseline (Ed25519 manifest + RSA-3072 + OTA_BOOT + WDT rollback + tap-to-accept UI)",
-      "channel": "unstable",
-      "clean_avatar": true,
-      "device_model_id": "muse-gadget-waveshare-s3-216",
-      "key_id": "k1",
-      "min_bootloader_ver": 1,
-      "release_seq": 1,
-      "sha256": "e1a06fff7cc0f77ab7ec15298ea32f98fb4580e3a94882aae2834db3bed74625",
-      "size": 2691072,
-      "target_devices": [
-        "*"
-      ],
-      "version": "1.1.0"
     }
   ],
   "key_id": "k1",
