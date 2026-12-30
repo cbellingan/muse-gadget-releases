@@ -3,14 +3,14 @@
     {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.2-r4/muse-gadget-waveshare_s3_216-v1.1.2-r4.bin",
       "board_id": "waveshare_s3_216",
-      "changelog": "Live Wi-Fi OTA verification build (ota_0 -> ota_1 round-trip test)",
+      "changelog": "Live Wi-Fi OTA verification build (r4)",
       "channel": "unstable",
       "clean_avatar": true,
       "device_model_id": "muse-gadget-waveshare-s3-216",
       "key_id": "k1",
       "min_bootloader_ver": 1,
       "release_seq": 4,
-      "sha256": "cbac1655239fdd8d831d5ea22f652efc1b5b41c5edceabf386c26fd9afc77f1f",
+      "sha256": "cba63acd641677c26229547514a490d3e384d8efefe97f92831eb4f032d25c41",
       "size": 2691072,
       "target_devices": [
         "*"
