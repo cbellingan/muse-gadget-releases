@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.2-r3/muse-gadget-waveshare_s3_216-v1.1.2-r3.bin",
+      "board_id": "waveshare_s3_216",
+      "changelog": "Move OTA catalog BSS to PSRAM (+14.5 KB DMA headroom) + About > FW updates",
+      "channel": "unstable",
+      "clean_avatar": true,
+      "device_model_id": "muse-gadget-waveshare-s3-216",
+      "key_id": "k1",
+      "min_bootloader_ver": 1,
+      "release_seq": 3,
+      "sha256": "883af9a20c13e1f7a2e34c8767c5cbb0d7fa754627aa682015b6a20a2505f5cf",
+      "size": 2691072,
+      "target_devices": [
+        "*"
+      ],
+      "version": "1.1.2"
+    },
+    {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.1-r2/muse-gadget-waveshare_s3_216-v1.1.1-r2.bin",
       "board_id": "waveshare_s3_216",
       "changelog": "Add Settings > About > FW build list and on-demand signed Wi-Fi OTA updates",
