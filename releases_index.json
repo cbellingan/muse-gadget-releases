@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.5-r9/muse-gadget-waveshare_s3_216-v1.1.5-r9.bin",
+      "board_id": "waveshare_s3_216",
+      "changelog": "3-screen vertical swipe stack (Home/Conversation/App), isolated App canvas + persistence + call preemption, display.canvas schema/payload fix, live preview FPS",
+      "channel": "unstable",
+      "clean_avatar": true,
+      "device_model_id": "muse-gadget-waveshare-s3-216",
+      "key_id": "k1",
+      "min_bootloader_ver": 1,
+      "release_seq": 9,
+      "sha256": "0d84eb3526ede41b23327bb544b7f5988b428c50be7d1557f2d6ff59cfdd7aaa",
+      "size": 2822144,
+      "target_devices": [
+        "*"
+      ],
+      "version": "1.1.5"
+    },
+    {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.5-r8/muse-gadget-waveshare_s3_216-v1.1.5-r8.bin",
       "board_id": "waveshare_s3_216",
       "changelog": "3-screen swipe stack (Home/Conversation/App), App canvas persistence & call preemption, display.canvas schema/payload fix, live preview FPS override, GIF re-up",
