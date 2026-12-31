@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.8-r12/muse-gadget-waveshare_s3_216-v1.1.8-r12.bin",
+      "board_id": "waveshare_s3_216",
+      "changelog": "App-screen touch coordinates (touch.down/up/tap with x,y,screen,element_id), interactive canvas button elements with instant press feedback & local state/calcu",
+      "channel": "unstable",
+      "clean_avatar": true,
+      "device_model_id": "muse-gadget-waveshare-s3-216",
+      "key_id": "k1",
+      "min_bootloader_ver": 1,
+      "release_seq": 12,
+      "sha256": "eb0c27daf31c9189027ed5bf09941d540206eb0a167c7d31a83261a4182d075f",
+      "size": 2822144,
+      "target_devices": [
+        "*"
+      ],
+      "version": "1.1.8"
+    },
+    {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.7-r11/muse-gadget-waveshare_s3_216-v1.1.7-r11.bin",
       "board_id": "waveshare_s3_216",
       "changelog": "Fix VM upload offset-0 DMA stall (PSRAM upload task stack, zero internal DMA hit, static RX gen token, REQ_MAX_STREAMS=5), clear upload_busy before command res",
