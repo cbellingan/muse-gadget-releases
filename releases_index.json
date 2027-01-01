@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.9-r13/muse-gadget-waveshare_s3_216-v1.1.9-r13.bin",
+      "board_id": "waveshare_s3_216",
+      "changelog": "Power & battery idle fixes (#6): park asleep/idle background tasks, QMI8658A accel-LP + sleep power-down, USB always-on + configurable battery idle dim (30s->2",
+      "channel": "unstable",
+      "clean_avatar": true,
+      "device_model_id": "muse-gadget-waveshare-s3-216",
+      "key_id": "k1",
+      "min_bootloader_ver": 1,
+      "release_seq": 13,
+      "sha256": "52b201f6e060f5e212109a05645bd274d4d2d952d1d6adbcb8e62d63a26b72b6",
+      "size": 2822144,
+      "target_devices": [
+        "*"
+      ],
+      "version": "1.1.9"
+    },
+    {
       "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.8-r12/muse-gadget-waveshare_s3_216-v1.1.8-r12.bin",
       "board_id": "waveshare_s3_216",
       "changelog": "App-screen touch coordinates (touch.down/up/tap with x,y,screen,element_id), interactive canvas button elements with instant press feedback & local state/calcu",
@@ -113,23 +130,6 @@
       "min_bootloader_ver": 1,
       "release_seq": 4,
       "sha256": "cba63acd641677c26229547514a490d3e384d8efefe97f92831eb4f032d25c41",
-      "size": 2691072,
-      "target_devices": [
-        "*"
-      ],
-      "version": "1.1.2"
-    },
-    {
-      "bin_url": "https://github.com/cbellingan/muse-gadget-releases/releases/download/v1.1.2-r3/muse-gadget-waveshare_s3_216-v1.1.2-r3.bin",
-      "board_id": "waveshare_s3_216",
-      "changelog": "On-device About > FW update browser, PSRAM OTA catalog, Gate 1 lazy LittleFS probe fix",
-      "channel": "unstable",
-      "clean_avatar": true,
-      "device_model_id": "muse-gadget-waveshare-s3-216",
-      "key_id": "k1",
-      "min_bootloader_ver": 1,
-      "release_seq": 3,
-      "sha256": "399ef8c1a97251afe000183d1fd01d140dd6074bb0b42da4d06654d6e5cd4a5f",
       "size": 2691072,
       "target_devices": [
         "*"
